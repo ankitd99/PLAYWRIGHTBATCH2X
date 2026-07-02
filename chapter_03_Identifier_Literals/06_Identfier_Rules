@@ -1,0 +1,23 @@
+var _a= 9;
+var $a=10;
+var a =11;
+
+// Subsequent characters
+var abc= 12;
+var ab$=13;
+var a_$=14;
+
+//var 12=12; not accepted as variable name starts with number
+
+//case senstive -- string must have ""
+var Name= "Ankit";
+var name= "Ankita";
+
+// var Ankit Dwivedi ="Hello"; Cannot contain spaces
+// var Ankit-Dwivedi "Hi"; Cannot contain Hypens
+// var Ankit*Dwivedi = "Hey"; Cannot contain special characters
+
+var Ankit_Dwivedi$= 18; 
+
+//unicode characters
+var ankit18dwivedi="How are you";
