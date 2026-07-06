@@ -1,6 +1,6 @@
 # Playwright Batch 2x
 
-This repository is used to learn **Playwright** using **JavaScript** and **TypeScript**. It contains chapter-wise code examples, exercises, and reference materials covering JavaScript fundamentals, identifiers, literals, comments, variables, functions, scope, hoisting, and VS Code shortcuts.
+This repository is used to learn **Playwright** using **JavaScript** and **TypeScript**. It contains chapter-wise code examples, exercises, and reference materials covering JavaScript fundamentals, identifiers, literals, comments, and VS Code shortcuts.
 
 ---
 
@@ -11,8 +11,7 @@ This repository is used to learn **Playwright** using **JavaScript** and **TypeS
 3. [Chapters](#chapters)
 4. [Getting Started](#getting-started)
 5. [VS Code Shortcuts](#vs-code-shortcuts)
-6. [JavaScript Naming Conventions Covered](#javascript-naming-conventions-covered)
-7. [Contributing](#contributing)
+6. [Contributing](#contributing)
 
 ---
 
@@ -47,16 +46,6 @@ PlaywrightBatch2x/
 │   ├── javascript_identifiers.js
 │   ├── VS_Code_MAC_Keyboardshortcut.md
 │   └── VS_Code_WIN_Keyboardshortcut.md
-├── chapter_04_Javascript_Concepts/             # Variables, Functions, Scope & Hoisting
-│   ├── 09_var_let_cons.js
-│   ├── 10_functions.js
-│   ├── 11_var_explained.js
-│   ├── 12_let_people_love.js
-│   ├── 13_const_explained.js
-│   ├── 14_var_functionscoped.js
-│   ├── 15_let_scope.js
-│   ├── 16_Hoisting.js
-│   └── 17_hoisting_fn.js
 └── README.md                                   # You are here!
 ```
 
@@ -84,19 +73,6 @@ PlaywrightBatch2x/
 | `07_Identifier_Part2.js` | Naming conventions (camelCase, PascalCase, snake_case, Hungarian, etc.) |
 | `08_Comments.js` | Single-line and multi-line comments |
 | `javascript_identifiers.js` | Comprehensive examples of valid vs invalid identifiers |
-
-### Chapter 04: Variables, Functions, Scope & Hoisting
-| File | Description |
-|------|-------------|
-| `09_var_let_cons.js` | Overview of `var`, `let`, and `const` |
-| `10_functions.js` | Functions in JavaScript |
-| `11_var_explained.js` | `var` explained |
-| `12_let_people_love.js` | `let` declarations |
-| `13_const_explained.js` | `const` explained |
-| `14_var_functionscoped.js` | `var` function scope |
-| `15_let_scope.js` | `let` block scope |
-| `16_Hoisting.js` | Hoisting concepts |
-| `17_hoisting_fn.js` | Function hoisting |
 
 ---
 
