@@ -1,6 +1,6 @@
 //JS Engine
-//Line by Line execution as well as JIT
-
+//Line by Line execution as well as JIT COmpilation
+// how var hositing is done 
 console.log(greeting);
 var greeting= ("Hello");
 console.log(greeting);

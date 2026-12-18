@@ -15,3 +15,6 @@ function printHello(){
 console.log("G :-",a);
 printHello();
 
+
+
+// why "F :- 30" is printed because it picks latest value assigned strange concept and the reason var is not used more 

@@ -9,7 +9,7 @@ var a_$=14;
 
 //var 12=12; not accepted as variable name starts with number
 
-//case senstive -- string must have ""
+//case senstive means both variables are different & string must have ""
 var Name= "Ankit";
 var name= "Ankita";
 
@@ -17,7 +17,7 @@ var name= "Ankita";
 // var Ankit-Dwivedi "Hi"; Cannot contain Hypens
 // var Ankit*Dwivedi = "Hey"; Cannot contain special characters
 
-var Ankit_Dwivedi$= 18; 
+var Ankit_Dwivedi09$ = 18; 
 
 //unicode characters
 var ankit18dwivedi="How are you";

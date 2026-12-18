@@ -1,4 +1,4 @@
-// let -- Block Speed
+// let -- Block Scoped
 
 let a=10;
 
@@ -11,7 +11,7 @@ retryCount = retryCount + 1;
 console.log("Retry Attempt Value:" ,retryCount);
 
 
-// let retryCount=5;  SyntaxError: Identifier 'retryCount' has already been declared
+// let retryCount = 5; SyntaxError: Identifier 'retryCount' has already been declared
 
 let testStatus="pending";
 if(testStatus === "pending"){

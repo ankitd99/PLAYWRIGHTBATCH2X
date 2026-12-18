@@ -17,4 +17,4 @@ function printHello(){
 
 printHello();
 
-//var :- is not trust worthy,dual faced 
+//var :- is not trust worthy,dual faced

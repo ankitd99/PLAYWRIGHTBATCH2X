@@ -1,5 +1,6 @@
+// Inbuilt Utility 
 console.log(process.platform);
-
+// process in inbuilt variable 
 //MAC -- DARWIN
 //WINDOWS -- WIN32
 //LINUX -- LINUX

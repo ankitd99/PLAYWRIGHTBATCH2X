@@ -1,3 +1,4 @@
+// best practice use variable name in lowercase
 var name ="Ankit";
 
 // ============================================================
